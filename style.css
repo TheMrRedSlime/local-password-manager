@@ -1,0 +1,35 @@
+body {
+  background: #121212;
+  color: #eee;
+  font-family: sans-serif;
+  padding: 10px;
+}
+input, button {
+  display: block;
+  margin: 8px auto;
+  padding: 8px;
+  width: 95%;
+  background: #1e1e1e;
+  color: #eee;
+  border: 1px solid #333;
+  border-radius: 5px;
+}
+
+button {
+  cursor: pointer;
+}
+
+#manager > div > input[type="password"] {
+  width: auto;
+  flex: 1;
+}
+
+#manager > div > button#copy {
+  width: auto;
+  padding: 4px 8px;
+}
+
+#manager > div:last-of-type > button {
+  width: auto;
+  flex: 1;
+}

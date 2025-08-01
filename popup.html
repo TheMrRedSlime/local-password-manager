@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Password Manager</title>
+  <style>
+    html, body {
+      width: 350px;
+      height: auto;
+      overflow-y: auto;
+      margin: 0;
+      padding: 10px;
+    }
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="auth">
+    <h1 id="auth-title">Login</h1>
+    <input id="master-password" type="password" placeholder="Master Password">
+    <button id="auth-btn" style="color: lime;">Enter</button>
+    <button id="delete-all-btn" style="color: red;">Delete all data</button>
+  </div>
+  <div id="manager" style="display:none;">
+    <input id="url" placeholder="URL">
+    <input id="email" placeholder="Email/Username">
+    <div style="display:flex; align-items:center; gap: 6px;">
+      <input id="password" type="password" placeholder="Password" style="flex: 1;">
+      <button id="copy" style="width:auto; padding: 4px 8px;">📋</button>
+    </div>
+    <button id="save">Save</button>
+    <button id="delete" style="color: red;">Delete</button>
+    <button id="logout">Logout</button>
+  </div>
+  <script src="sjcl.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
